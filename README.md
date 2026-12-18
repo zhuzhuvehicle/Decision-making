@@ -89,9 +89,17 @@ Dynamic interaction-risk field for a cut-in in highD recording 26.
 The following GIFs show spatial risk-field changes in the supplied circular case visualizations.
 
 
-<img width="864" height="960" alt="(c) Hard-braking car-following scenario II" src="https://github.com/user-attachments/assets/8b040ce7-a1df-44c4-bd9c-c85b9d55a152" />
-<img width="864" height="960" alt="(b) Hard-braking car-following scenario I" src="https://github.com/user-attachments/assets/eacfe886-cfb8-4816-b01b-36204a02af57" />
-<img width="864" height="960" alt="(a) Adjacent vehicle cut-in" src="https://github.com/user-attachments/assets/39dc0497-3272-49b1-afac-bab8e41b20ca" />
+<p align="center">
+  <img width="480" alt="(c) Hard-braking car-following scenario II" src="https://github.com/user-attachments/assets/8b040ce7-a1df-44c4-bd9c-c85b9d55a152" />
+</p>
+
+<p align="center">
+  <img width="480" alt="(b) Hard-braking car-following scenario I" src="https://github.com/user-attachments/assets/eacfe886-cfb8-4816-b01b-36204a02af57" />
+</p>
+
+<p align="center">
+  <img width="480" alt="(a) Adjacent vehicle cut-in" src="https://github.com/user-attachments/assets/39dc0497-3272-49b1-afac-bab8e41b20ca" />
+</p>
 
 
 ### 4.2 Policy Performance in highway-env
