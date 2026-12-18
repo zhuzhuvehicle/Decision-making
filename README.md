@@ -117,11 +117,16 @@ Fig. 25. CARLA-based driver-in-the-loop experimental platform.
 
 The paper describes the ego vehicle avoiding the first conflict with a lane change, then slowing down early during the second interaction before changing lanes again. The risk and trajectory animations below show the supplied successful-run media.
 
-Main run
+#### Main Run
+
 https://github.com/user-attachments/assets/5193a122-3cf0-49e3-bdc2-7a97f2bf8973
-Bird view
+
+#### Bird's-Eye View
+
 https://github.com/user-attachments/assets/502bcfad-2fdc-42e3-8efd-75d74a500c5f
-Driver view
+
+#### Driver's View
+
 https://github.com/user-attachments/assets/3149050f-55c5-4ba6-95fa-9839773cb8da
 
 <img width="3222" height="850" alt="risk_2d_no_titles" src="https://github.com/user-attachments/assets/20d0c2e7-541e-4607-9855-ee4dd7c49158" />
