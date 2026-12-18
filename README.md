@@ -136,11 +136,17 @@ https://github.com/user-attachments/assets/3149050f-55c5-4ba6-95fa-9839773cb8da
 ### Collision Run
 
 The paper’s comparison shows the collision run maintaining nearly constant speed through the second conflict, without the early braking response observed in the collision-free run.
-Main run
+
+#### Main Run
+
 https://github.com/user-attachments/assets/1f20f070-a634-4e00-a31e-f12371142fa5
-Bird view
+
+#### Bird's-Eye View
+
 https://github.com/user-attachments/assets/47deae26-7a07-43d3-8fdd-9924cd100074
-Driver view
+
+#### Driver's View
+
 https://github.com/user-attachments/assets/1588f4fc-1c4e-4d35-8585-87de0f7258e6
 
 <img width="2148" height="567" alt="tracks_2d_no_titles" src="https://github.com/user-attachments/assets/5bf306a3-67d3-4c52-af39-8cb6b5f72686" />
