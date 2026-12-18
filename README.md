@@ -1,5 +1,3 @@
-<img width="864" height="960" alt="(a) Adjacent vehicle cut-in" src="https://github.com/user-attachments/assets/22cb3337-b64f-4c95-89f2-3cefbb591900" /><img width="864" height="960" alt="(c) Hard-braking car-following scenario II" src="https://github.com/user-attachments/assets/8e9a43d9-b595-430d-8f98-babdec5b9426" /># Decision-making
-
 ## Table of Contents
 
 - [1. Overview](#1-overview)
